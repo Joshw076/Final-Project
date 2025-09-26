@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a6303c46a11f884ca2483f92a83d966, type: 3}
+  m_Name: MainBuilding
+  m_EditorClassIdentifier: 
+  unitId: MainBase_test
+  unitName: MainBase
+  unitIcon: {fileID: 0}
+  unitPrefab: {fileID: 0}
+  isSpell: 0
+  unitType: 1
+  unitTribe: 0
+  cost: 1
+  maxHealth: 100
+  damage: 10
+  attackRange: 1.5
+  attackCooldown: 1
+  moveSpeed: 3
+  energyCost: 0
+  energyPerSecond: 0
+  attackEffect: {fileID: 0}
+  splashRadius: 0
+  attackType: 1
+  targetPriority: 0
+  projectilePrefab: {fileID: 0}
+  statusEffectData: {fileID: 0}
+  bonusVsStatus: 0
+  bonusVsTribe: 0
+  targetingConfig: {fileID: 0}

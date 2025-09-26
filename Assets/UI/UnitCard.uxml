@@ -1,0 +1,8 @@
+<engine:UXML xmlns:engine="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/UnitCard.uss?fileID=7433441132597879392&amp;guid=fb97a6a6fff7d3b4c9c7d9874708255c&amp;type=3#UnitCard" />
+    <engine:VisualElement class="unit-card">
+        <engine:Image name="unitImage" />
+        <engine:Label name="unitName" />
+        <engine:Label name="unitCost" />
+    </engine:VisualElement>
+</engine:UXML>

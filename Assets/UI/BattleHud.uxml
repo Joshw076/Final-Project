@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/BattleHud.uss?fileID=7433441132597879392&amp;guid=2d2f90a92a05b304596956cf80be0058&amp;type=3#BattleHud" />
+    <ui:VisualElement name="battle-hud" class="battle-hud">
+        <ui:VisualElement name="energy-bar-root" class="energy-bar-root">
+            <ui:VisualElement name="energy-bar-fill" class="energy-bar-fill" />
+            <ui:Label name="energy-bar-label" text="0 / 10" class="energy-bar-label" />
+        </ui:VisualElement>
+        <ui:VisualElement name="bench-root" class="bench-root">
+            <ui:VisualElement name="bench-bar" class="bench-bar">
+                <ui:VisualElement name="slot-1" class="bench-slot" />
+                <ui:VisualElement name="slot-2" class="bench-slot" />
+                <ui:VisualElement name="slot-3" class="bench-slot" />
+                <ui:VisualElement name="slot-4" class="bench-slot" />
+                <ui:VisualElement name="slot-5" class="bench-slot" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
